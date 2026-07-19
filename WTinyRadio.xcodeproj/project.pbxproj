@@ -1,0 +1,420 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		092987E0D89927ED267F9781 /* YouTubeMusicBadge.png in Resources */ = {isa = PBXBuildFile; fileRef = 4BD1C9AB56A2F38ACA516A5F /* YouTubeMusicBadge.png */; };
+		0DCE9BDA5118CC9320DED4EB /* AppIcon-60@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = F63EFFF59E7498DD387BE8AD /* AppIcon-60@2x.png */; };
+		1AD734EADA2CDE097577961B /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF4F23AA722F67146F7C8CD4 /* AppModel.swift */; };
+		25C045F98ADDAD5F84BCE6F5 /* RadioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A008EB99B5B366CA9514311C /* RadioPlayer.swift */; };
+		29C662FD258F3A86E5AC0841 /* BrandBadge.png in Resources */ = {isa = PBXBuildFile; fileRef = 484A50E647DF14D1C4758327 /* BrandBadge.png */; };
+		2FFB26FD4F21BB3152619A24 /* AppIcon-1024.png in Resources */ = {isa = PBXBuildFile; fileRef = 45C89D1B9F7044C032F8235D /* AppIcon-1024.png */; };
+		32257722C96E20D8A46726FA /* WTinyRadioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1086F7BC8AC309A501617C59 /* WTinyRadioApp.swift */; };
+		5DA9D602121DC0877ED732A0 /* AppleMusicBadge.png in Resources */ = {isa = PBXBuildFile; fileRef = 6A0F28F888AD4CB54AB58C5A /* AppleMusicBadge.png */; };
+		6CE96C80657243BC699C1203 /* LiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 771F2D85FE73037521339D5B /* LiveView.swift */; };
+		6F820F15D31D53BEA356FA14 /* SpotifyBadge.png in Resources */ = {isa = PBXBuildFile; fileRef = 80627C744D791F37F108E6A0 /* SpotifyBadge.png */; };
+		92E75EE71D307217D6E85172 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F178B988B1946F56CBD1D4A4 /* Theme.swift */; };
+		AC0E9922F21D56AB618C925A /* StudioBackground.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 628F34746A687D7CBB4239A0 /* StudioBackground.jpg */; };
+		BA95DF94101830E5ED8153AD /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCD28E230CB89D0F2F628BBD /* ScheduleView.swift */; };
+		C107CB9174E5A48A433BF751 /* AppIcon-60@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 3A5906E63E8C4063AB9E454F /* AppIcon-60@3x.png */; };
+		CF002EE10F93718B70ACC3C3 /* SupportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A68B35B98FDE7500FDB1B6 /* SupportView.swift */; };
+		D6B475720F9C3111833E7C28 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 492DA52067397E9310921275 /* Models.swift */; };
+		E639714E6A78F49D1BBA2852 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACE497669C57AFE0B445AC9 /* APIClient.swift */; };
+		ECE97A39A3269D954BFB93AA /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7006571A0BD21E90A826A85B /* ChatView.swift */; };
+		FF8BA2DE004670A08DB78AF7 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC16A54F5EAF6ACC7361D327 /* RootView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0205AD9FF04D19DC4E8DFFA3 /* WTinyRadio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WTinyRadio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1086F7BC8AC309A501617C59 /* WTinyRadioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WTinyRadioApp.swift; sourceTree = "<group>"; };
+		3A5906E63E8C4063AB9E454F /* AppIcon-60@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon-60@3x.png"; sourceTree = "<group>"; };
+		45C89D1B9F7044C032F8235D /* AppIcon-1024.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon-1024.png"; sourceTree = "<group>"; };
+		484A50E647DF14D1C4758327 /* BrandBadge.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = BrandBadge.png; sourceTree = "<group>"; };
+		492DA52067397E9310921275 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		4BD1C9AB56A2F38ACA516A5F /* YouTubeMusicBadge.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = YouTubeMusicBadge.png; sourceTree = "<group>"; };
+		628F34746A687D7CBB4239A0 /* StudioBackground.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = StudioBackground.jpg; sourceTree = "<group>"; };
+		6A0F28F888AD4CB54AB58C5A /* AppleMusicBadge.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AppleMusicBadge.png; sourceTree = "<group>"; };
+		7006571A0BD21E90A826A85B /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		771F2D85FE73037521339D5B /* LiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveView.swift; sourceTree = "<group>"; };
+		80627C744D791F37F108E6A0 /* SpotifyBadge.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = SpotifyBadge.png; sourceTree = "<group>"; };
+		A008EB99B5B366CA9514311C /* RadioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioPlayer.swift; sourceTree = "<group>"; };
+		A0A68B35B98FDE7500FDB1B6 /* SupportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportView.swift; sourceTree = "<group>"; };
+		BACE497669C57AFE0B445AC9 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		DC16A54F5EAF6ACC7361D327 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		E1FA1A6FEF4ADDD41710367C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		EF4F23AA722F67146F7C8CD4 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		F178B988B1946F56CBD1D4A4 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F63EFFF59E7498DD387BE8AD /* AppIcon-60@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon-60@2x.png"; sourceTree = "<group>"; };
+		FCD28E230CB89D0F2F628BBD /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		102590629E0947572D4CDDA5 /* WTinyRadio */ = {
+			isa = PBXGroup;
+			children = (
+				E1FA1A6FEF4ADDD41710367C /* Info.plist */,
+				243D0202D6783E89EFFE311A /* App */,
+				87AF28B0131BC99057D8BA9F /* Models */,
+				1B6BC54EA57A41B980F02618 /* Resources */,
+				68E853EF390FC347863EA664 /* Services */,
+				F0850E9FBB12E607ED8371F7 /* Views */,
+			);
+			path = WTinyRadio;
+			sourceTree = "<group>";
+		};
+		1B6BC54EA57A41B980F02618 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F63EFFF59E7498DD387BE8AD /* AppIcon-60@2x.png */,
+				3A5906E63E8C4063AB9E454F /* AppIcon-60@3x.png */,
+				45C89D1B9F7044C032F8235D /* AppIcon-1024.png */,
+				6A0F28F888AD4CB54AB58C5A /* AppleMusicBadge.png */,
+				484A50E647DF14D1C4758327 /* BrandBadge.png */,
+				80627C744D791F37F108E6A0 /* SpotifyBadge.png */,
+				628F34746A687D7CBB4239A0 /* StudioBackground.jpg */,
+				4BD1C9AB56A2F38ACA516A5F /* YouTubeMusicBadge.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		243D0202D6783E89EFFE311A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F178B988B1946F56CBD1D4A4 /* Theme.swift */,
+				1086F7BC8AC309A501617C59 /* WTinyRadioApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3F914F10C8473ED75FC93EE4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0205AD9FF04D19DC4E8DFFA3 /* WTinyRadio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		68E853EF390FC347863EA664 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BACE497669C57AFE0B445AC9 /* APIClient.swift */,
+				EF4F23AA722F67146F7C8CD4 /* AppModel.swift */,
+				A008EB99B5B366CA9514311C /* RadioPlayer.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		87AF28B0131BC99057D8BA9F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				492DA52067397E9310921275 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8BE0B86383D1C355E0649674 = {
+			isa = PBXGroup;
+			children = (
+				102590629E0947572D4CDDA5 /* WTinyRadio */,
+				3F914F10C8473ED75FC93EE4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F0850E9FBB12E607ED8371F7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7006571A0BD21E90A826A85B /* ChatView.swift */,
+				771F2D85FE73037521339D5B /* LiveView.swift */,
+				DC16A54F5EAF6ACC7361D327 /* RootView.swift */,
+				FCD28E230CB89D0F2F628BBD /* ScheduleView.swift */,
+				A0A68B35B98FDE7500FDB1B6 /* SupportView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D375DB49F3D4BE51E4FC7C4E /* WTinyRadio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DA7998613D876BEF9F428BD /* Build configuration list for PBXNativeTarget "WTinyRadio" */;
+			buildPhases = (
+				089347818A4D27850902649E /* Sources */,
+				4D7A7B231CB698EED7EC7464 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WTinyRadio;
+			packageProductDependencies = (
+			);
+			productName = WTinyRadio;
+			productReference = 0205AD9FF04D19DC4E8DFFA3 /* WTinyRadio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CF874AC5A01AB463D6BC67DB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					D375DB49F3D4BE51E4FC7C4E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 8116639CB997051824CFD5FB /* Build configuration list for PBXProject "WTinyRadio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8BE0B86383D1C355E0649674;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3F914F10C8473ED75FC93EE4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D375DB49F3D4BE51E4FC7C4E /* WTinyRadio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4D7A7B231CB698EED7EC7464 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2FFB26FD4F21BB3152619A24 /* AppIcon-1024.png in Resources */,
+				0DCE9BDA5118CC9320DED4EB /* AppIcon-60@2x.png in Resources */,
+				C107CB9174E5A48A433BF751 /* AppIcon-60@3x.png in Resources */,
+				5DA9D602121DC0877ED732A0 /* AppleMusicBadge.png in Resources */,
+				29C662FD258F3A86E5AC0841 /* BrandBadge.png in Resources */,
+				6F820F15D31D53BEA356FA14 /* SpotifyBadge.png in Resources */,
+				AC0E9922F21D56AB618C925A /* StudioBackground.jpg in Resources */,
+				092987E0D89927ED267F9781 /* YouTubeMusicBadge.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		089347818A4D27850902649E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E639714E6A78F49D1BBA2852 /* APIClient.swift in Sources */,
+				1AD734EADA2CDE097577961B /* AppModel.swift in Sources */,
+				ECE97A39A3269D954BFB93AA /* ChatView.swift in Sources */,
+				6CE96C80657243BC699C1203 /* LiveView.swift in Sources */,
+				D6B475720F9C3111833E7C28 /* Models.swift in Sources */,
+				25C045F98ADDAD5F84BCE6F5 /* RadioPlayer.swift in Sources */,
+				FF8BA2DE004670A08DB78AF7 /* RootView.swift in Sources */,
+				BA95DF94101830E5ED8153AD /* ScheduleView.swift in Sources */,
+				CF002EE10F93718B70ACC3C3 /* SupportView.swift in Sources */,
+				92E75EE71D307217D6E85172 /* Theme.swift in Sources */,
+				32257722C96E20D8A46726FA /* WTinyRadioApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4C75D236C54371FFFCD680BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HQQVUKVTAA;
+				INFOPLIST_FILE = WTinyRadio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wtinyradio.app;
+				PRODUCT_NAME = WTinyRadio;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		63B340FA22A4A7356A3506B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DDE4D18F96902AED7F05D8C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HQQVUKVTAA;
+				INFOPLIST_FILE = WTinyRadio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wtinyradio.app;
+				PRODUCT_NAME = WTinyRadio;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E40E562FF4736403AB98F8A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8116639CB997051824CFD5FB /* Build configuration list for PBXProject "WTinyRadio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				63B340FA22A4A7356A3506B3 /* Debug */,
+				E40E562FF4736403AB98F8A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8DA7998613D876BEF9F428BD /* Build configuration list for PBXNativeTarget "WTinyRadio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C75D236C54371FFFCD680BA /* Debug */,
+				DDE4D18F96902AED7F05D8C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CF874AC5A01AB463D6BC67DB /* Project object */;
+}
